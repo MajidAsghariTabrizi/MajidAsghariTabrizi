@@ -89,7 +89,7 @@ Rust · Arbitrum · Financial infrastructure
 
 Also building **[Universal Engineering Agent](https://github.com/MajidAsghariTabrizi/universal-engineering-agent)**: a vendor-independent reference kernel for inspecting, planning, verifying, and recovering engineering work.
 
-Also building **[DSH Workbench Context](https://github.com/MajidAsghariTabrizi/dsh-workbench-context)**: before a coding agent edits a symbol, see which definition, callers and tests fit in four files — an independent DeepSeek Harness plugin with a 30-second local demo and published field notes on nine public repositories. [v0.1.0 release](https://github.com/MajidAsghariTabrizi/dsh-workbench-context/releases/tag/v0.1.0) · [Field notes](https://github.com/MajidAsghariTabrizi/dsh-workbench-context/blob/main/docs/field-notes.md)
+Also building **[DSH Workbench Context](https://github.com/MajidAsghariTabrizi/dsh-workbench-context)**: before a coding agent edits a symbol, see which definition, callers and tests fit in four files — an independent DeepSeek Harness plugin with a 30-second local demo and published field notes on nine public repositories. [Interactive demo ↗](https://quantiviq.xyz/work/dsh-workbench-context) · [v0.1.0 release](https://github.com/MajidAsghariTabrizi/dsh-workbench-context/releases/tag/v0.1.0) · [Field notes](https://github.com/MajidAsghariTabrizi/dsh-workbench-context/blob/main/docs/field-notes.md)
 
 ---
 
