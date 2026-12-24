@@ -1,97 +1,39 @@
-<p align="center">
-  <img src="assets/identity.svg" width="100%" alt="Majid Asghari Tabrizi — Product strategy. AI infrastructure. Systems engineering. From intent to evidence to execution." />
-</p>
+# The agent found two checkout rules. Only one runs.
 
-<p align="center">
-  <a href="https://quantiviq.xyz/profile"><strong>Portfolio</strong></a> &nbsp; / &nbsp;
-  <a href="https://quantiviq.xyz">Quantiviq</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/majid-asghari/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:majid@quantiviq.xyz">Let's talk</a>
-</p>
+I’m **Majid Asghari Tabrizi**, founder of Quantiviq. I build AI systems around decisions you can inspect, from the code an agent reads to what it does when a request fails.
 
-# I build systems that can explain their decisions.
+[Try the checkout puzzle](#which-rule-runs) · [Run the model router](https://github.com/MajidAsghariTabrizi/free-best-router#quick-start-60-seconds) · [Explore Quantiviq](https://quantiviq.xyz/profile)
 
-I'm **Majid Asghari Tabrizi**, a product strategist and AI systems builder based in Iran, and the founder of **[Quantiviq](https://quantiviq.xyz)**. I connect product judgment with the infrastructure behind it: what an agent knows, which model it calls, what it can do, and how it recovers.
+## Which rule runs?
 
-My work follows one thread: **make evidence, uncertainty, and failure part of the design.**
+You’re about to change checkout. Search finds two files that define `canOrder`. The call site uses a different name, `permitted`. Which definition should the agent read before it edits anything?
 
-## Selected systems
+<details>
+<summary><strong>Follow the call and reveal the answer</strong></summary>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/MajidAsghariTabrizi/bandpass"><img src="assets/bandpass-card.svg" width="100%" alt="01 / Bandpass — context compilation: rank, verify, resolve, compress." /></a>
+The call reaches **`shop/policy.js`** through a re-export. The other definition shares its name but sits outside the import path.
 
-### [Bandpass](https://github.com/MajidAsghariTabrizi/bandpass)
+[Call site](https://github.com/MajidAsghariTabrizi/dsh-workbench-context/blob/main/examples/checkout/app/checkout.js#L4) → [Re-export](https://github.com/MajidAsghariTabrizi/dsh-workbench-context/blob/main/examples/checkout/shop/index.js#L1) → [Live rule](https://github.com/MajidAsghariTabrizi/dsh-workbench-context/blob/main/examples/checkout/shop/policy.js#L1). The [checkout test](https://github.com/MajidAsghariTabrizi/dsh-workbench-context/blob/main/examples/checkout/test/checkout.test.js#L9-L11) checks what happens to an unpaid cart.
 
-**Give agents better grounds.** Compiles memory, files, state, and evidence into a compact, inspectable Context Capsule over MCP.
+</details>
 
-TypeScript · MCP · Context engineering
+**DSH Workbench Context** picks the definition, caller, re-export, and test that fit the budget. **Bandpass** makes a different context decision: which memories and sources still hold up when they disagree? [Try the checkout demo](https://quantiviq.xyz/work/dsh-workbench-context) · [Get the Workbench code](https://github.com/MajidAsghariTabrizi/dsh-workbench-context) · [Compile a context capsule in Bandpass](https://majidasgharitabrizi.github.io/bandpass/)
 
-[Try the interactive lab ↗](https://majidasgharitabrizi.github.io/bandpass/) · [Read the architecture](https://github.com/MajidAsghariTabrizi/bandpass/blob/main/docs/ARCHITECTURE.md)
+## What if the model hits a rate limit?
 
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/MajidAsghariTabrizi/credence"><img src="assets/credence-card.svg" width="100%" alt="02 / Credence — evidence-backed memory: record, correct, resume." /></a>
+**Free Best Router** gives your app one OpenAI-compatible endpoint. It discovers free-tier models, tracks route health, and tries another eligible model when an upstream rate-limits the request. You can see which model actually answered in the response headers. [Run it locally](https://github.com/MajidAsghariTabrizi/free-best-router#quick-start-60-seconds) · [Read the v0.2.0 release](https://github.com/MajidAsghariTabrizi/free-best-router/releases/tag/v0.2.0)
 
-### [Credence](https://github.com/MajidAsghariTabrizi/credence)
+## What if the agent process dies?
 
-**The process ends. The mission continues.** Evidence-linked agent memory, explicit unknowns, immutable belief history, and missions that resume from durable state.
+In **Credence’s** demo, you can kill a running mission and watch a fresh process pick up from the saved state. The same runtime keeps a record of what the agent believed and the evidence that changed its mind. [Run the kill-and-resume demo](https://github.com/MajidAsghariTabrizi/credence#kill-the-agent-the-mission-continues)
 
-TypeScript · Agent memory · Durable execution
+<details>
+<summary><strong>More work on verification and recovery</strong></summary>
 
-[Run the kill-and-resume demo ↗](https://github.com/MajidAsghariTabrizi/credence#kill-the-agent-the-mission-continues)
+- **Universal Engineering Agent** is a runnable reference kit for planning, checking, and recovering engineering work. [Explore the reference kit](https://github.com/MajidAsghariTabrizi/universal-engineering-agent)
+- **The Gambler** reports what happened when the lab put execution costs back into its simulated trades: none of the evaluated signals cleared the cost hurdle. [Read the findings](https://github.com/MajidAsghariTabrizi/the-gambler-trading-lab/blob/master/docs/research/ATLAS.md)
+- **Phoenix** explores how financial infrastructure can verify state and gate transactions. [See the architecture](https://github.com/MajidAsghariTabrizi/anti-gravity-phoenix-v4#system-overview)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/MajidAsghariTabrizi/free-best-router"><img src="assets/router-card.svg" width="100%" alt="03 / Free Best Router — discover, rank, route, recover." /></a>
+</details>
 
-### [Free Best Router](https://github.com/MajidAsghariTabrizi/free-best-router)
-
-**One endpoint. A changing model landscape.** Discovers and ranks free AI models, checks their health, and routes requests with bounded failover and cooldowns.
-
-JavaScript · Model routing · Self-hosted
-
-[Get started ↗](https://github.com/MajidAsghariTabrizi/free-best-router#quick-start-60-seconds)
-
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/MajidAsghariTabrizi/anti-gravity-phoenix-v4"><img src="assets/phoenix-card.svg" width="100%" alt="04 / Phoenix — verify state, price uncertainty, gate execution." /></a>
-
-### [Phoenix](https://github.com/MajidAsghariTabrizi/anti-gravity-phoenix-v4)
-
-**Execution has to earn permission.** Arbitrum financial infrastructure with independent state verification, conservative economics, and fail-closed transaction gates.
-
-Rust · Arbitrum · Financial infrastructure
-
-[Explore the system ↗](https://github.com/MajidAsghariTabrizi/anti-gravity-phoenix-v4#system-overview)
-
-</td>
-</tr>
-</table>
-
-## Research with an honest answer
-
-<a href="https://github.com/MajidAsghariTabrizi/the-gambler-trading-lab"><img src="assets/research.svg" width="100%" alt="The Gambler / Evidence-driven trading research. A decision to do nothing can be the right result." /></a>
-
-**[The Gambler](https://github.com/MajidAsghariTabrizi/the-gambler-trading-lab)** is my Python research lab for causal prediction, realistic execution costs, paper trading, and governed learning. Its published findings report that none of the evaluated signals cleared the execution-cost hurdle. The negative result is part of the work.
-
-[Findings and evidence ↗](https://github.com/MajidAsghariTabrizi/the-gambler-trading-lab/blob/master/docs/research/ATLAS.md) · [Reproducible cost fixture](https://github.com/MajidAsghariTabrizi/the-gambler-trading-lab/blob/master/docs/execution/COST_MATH.md)
-
-## How I build
-
-**Start with the decision.** Define the user, constraints, and economics before the architecture.<br>
-**Keep the evidence.** Preserve provenance, corrections, and unknowns.<br>
-**Design the recovery.** Bound retries, make authority explicit, and keep state durable.<br>
-**Make the work inspectable.** Ship runnable demos, clear limitations, and reproducible checks.
-
-Also building **[Universal Engineering Agent](https://github.com/MajidAsghariTabrizi/universal-engineering-agent)**: a vendor-independent reference kernel for inspecting, planning, verifying, and recovering engineering work.
-
-Also building **[DSH Workbench Context](https://github.com/MajidAsghariTabrizi/dsh-workbench-context)**: before a coding agent edits a symbol, see which definition, callers and tests fit in four files — an independent DeepSeek Harness plugin with a 30-second local demo and published field notes on nine public repositories. [Interactive demo ↗](https://quantiviq.xyz/work/dsh-workbench-context) · [v0.1.0 release](https://github.com/MajidAsghariTabrizi/dsh-workbench-context/releases/tag/v0.1.0) · [Field notes](https://github.com/MajidAsghariTabrizi/dsh-workbench-context/blob/main/docs/field-notes.md)
-
----
-
-**Working on AI-native organizations or agent infrastructure?**<br>
-[Explore Quantiviq](https://quantiviq.xyz) · [See my engineering work](https://quantiviq.xyz/profile) · [Get in touch](mailto:majid@quantiviq.xyz)
+I share the work and the decisions behind it at Quantiviq. [Portfolio](https://quantiviq.xyz/profile) · [LinkedIn](https://www.linkedin.com/in/majid-asghari/) · [Email](mailto:majid@quantiviq.xyz)
