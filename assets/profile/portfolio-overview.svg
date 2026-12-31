@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="title desc">
+  <title id="title">Portfolio overview — three connected domains</title>
+  <desc id="desc">Overview of three connected domains: Product and Marketplace Systems (sanitized leadership experience and Quantiviq), AI and Agent Infrastructure (Free Best Router, Bandpass, Credence, DSH Workbench Context, UEA), and Financial and Decision Systems (Phoenix retired, The Gambler final research archive). Sixteen forked study and curated repositories are shown separately as references, not authored systems.</desc>
+  <style>
+    :root { --bg:#F7F5F0; --surface:#FFFFFF; --ink:#161B26; --muted:#556070; --line:#D8DCE4; --blue:#1D4ED8; --teal:#0E7490; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0B0E14; --surface:#121722; --ink:#E8E6E1; --muted:#9AA4B4; --line:#263043; --blue:#3B82F6; --teal:#22D3EE; }
+    }
+    .bg { fill: var(--bg); }
+    .surface { fill: var(--surface); stroke: var(--line); stroke-width: 1.5; }
+    .rule { stroke: var(--line); stroke-width: 1; }
+    .ink { fill: var(--ink); font-family: Inter, Segoe UI, Helvetica Neue, Arial, sans-serif; }
+    .mono { fill: var(--muted); font-family: ui-monospace, SFMono-Regular, Cascadia Code, Consolas, monospace; }
+    .blue { fill: var(--blue); }
+    .teal { fill: var(--teal); }
+  </style>
+  <rect width="960" height="360" class="bg"/>
+  <rect x="0.5" y="0.5" width="959" height="359" fill="none" class="rule"/>
+  <text x="48" y="42" class="mono" font-size="18" letter-spacing="2">PORTFOLIO OVERVIEW  ·  28 PUBLIC REPOSITORIES  ·  12 ORIGINAL / 16 STUDIED</text>
+  <line x1="48" y1="58" x2="912" y2="58" class="rule"/>
+
+  <rect x="48" y="78" width="276" height="196" class="surface"/>
+  <rect x="48" y="78" width="276" height="5" class="blue"/>
+  <text x="68" y="116" class="mono" font-size="16">DOMAIN 01</text>
+  <text x="68" y="148" class="ink" font-size="22" font-weight="700">Product &amp; Marketplace</text>
+  <text x="68" y="174" class="ink" font-size="22" font-weight="700">Systems</text>
+  <text x="68" y="208" class="mono" font-size="14">Economics before features</text>
+  <text x="68" y="234" class="ink" font-size="16">Marketplace monetization</text>
+  <text x="68" y="256" class="ink" font-size="16">Retail media · vendor ecosystems</text>
+  <text x="68" y="278" class="mono" font-size="14">Quantiviq · sanitized leadership</text>
+
+  <rect x="342" y="78" width="276" height="196" class="surface"/>
+  <rect x="342" y="78" width="276" height="5" class="teal"/>
+  <text x="362" y="116" class="mono" font-size="16">DOMAIN 02</text>
+  <text x="362" y="148" class="ink" font-size="22" font-weight="700">AI &amp; Agent</text>
+  <text x="362" y="174" class="ink" font-size="22" font-weight="700">Infrastructure</text>
+  <text x="362" y="208" class="mono" font-size="14">Evidence before assumptions</text>
+  <text x="362" y="234" class="ink" font-size="16">Router · compiler · memory</text>
+  <text x="362" y="256" class="ink" font-size="16">Code context · kernel</text>
+  <text x="362" y="278" class="mono" font-size="14">5 released / reference systems</text>
+
+  <rect x="636" y="78" width="276" height="196" class="surface"/>
+  <rect x="636" y="78" width="276" height="5" class="blue"/>
+  <text x="656" y="116" class="mono" font-size="16">DOMAIN 03</text>
+  <text x="656" y="148" class="ink" font-size="22" font-weight="700">Financial &amp; Decision</text>
+  <text x="656" y="174" class="ink" font-size="22" font-weight="700">Systems</text>
+  <text x="656" y="208" class="mono" font-size="14">Reliability before automation</text>
+  <text x="656" y="234" class="ink" font-size="16">Phoenix — retired negative result</text>
+  <text x="656" y="256" class="ink" font-size="16">The Gambler — research archive</text>
+  <text x="656" y="278" class="mono" font-size="14">No live capital or profit claims</text>
+
+  <line x1="48" y1="296" x2="912" y2="296" class="rule"/>
+  <circle cx="58" cy="322" r="5" class="blue"/>
+  <text x="72" y="328" class="mono" font-size="14">RELEASED</text>
+  <circle cx="196" cy="322" r="5" class="teal"/>
+  <text x="210" y="328" class="mono" font-size="14">BETA / REFERENCE</text>
+  <circle cx="384" cy="322" r="5" class="blue"/>
+  <text x="398" y="328" class="mono" font-size="14">RETIRED / ARCHIVED</text>
+  <text x="912" y="328" text-anchor="end" class="mono" font-size="14">16 FORKS = STUDIED / CURATED, NOT AUTHORED</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Decision-gate architecture — from business economics to verified execution</title>
+  <desc id="desc">Five-stage decision architecture: define the economic gate, preserve evidence, separate intelligence from authority, verify before execution, and measure reconciled outcomes. Applies to both product decisions and automated systems.</desc>
+  <style>
+    :root { --bg:#F7F5F0; --surface:#FFFFFF; --ink:#161B26; --muted:#556070; --line:#D8DCE4; --blue:#1D4ED8; --teal:#0E7490; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0B0E14; --surface:#121722; --ink:#E8E6E1; --muted:#9AA4B4; --line:#263043; --blue:#3B82F6; --teal:#22D3EE; }
+    }
+    .bg { fill: var(--bg); }
+    .surface { fill: var(--surface); stroke: var(--line); stroke-width: 1.5; }
+    .rule { stroke: var(--line); stroke-width: 1; }
+    .ink { fill: var(--ink); font-family: Inter, Segoe UI, Helvetica Neue, Arial, sans-serif; }
+    .mono { fill: var(--muted); font-family: ui-monospace, SFMono-Regular, Cascadia Code, Consolas, monospace; }
+    .blue { fill: var(--blue); }
+    .teal { fill: var(--teal); }
+    .edge { stroke: var(--blue); stroke-width: 2; fill: none; }
+    .marker { fill: var(--blue); }
+  </style>
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" class="marker"/>
+    </marker>
+  </defs>
+  <rect width="960" height="340" class="bg"/>
+  <rect x="0.5" y="0.5" width="959" height="339" fill="none" class="rule"/>
+  <text x="48" y="42" class="mono" font-size="18" letter-spacing="2">DECISION-GATE ARCHITECTURE  ·  PRODUCT &amp; SYSTEMS</text>
+  <line x1="48" y1="58" x2="912" y2="58" class="rule"/>
+
+  <g>
+    <rect x="48" y="88" width="158" height="128" class="surface"/>
+    <rect x="48" y="88" width="158" height="5" class="blue"/>
+    <text x="64" y="122" class="mono" font-size="15">GATE 01</text>
+    <text x="64" y="152" class="ink" font-size="19" font-weight="700">Economics</text>
+    <text x="64" y="180" class="ink" font-size="15">Margins, costs,</text>
+    <text x="64" y="200" class="ink" font-size="15">incentives</text>
+
+    <rect x="242" y="88" width="158" height="128" class="surface"/>
+    <rect x="242" y="88" width="158" height="5" class="teal"/>
+    <text x="258" y="122" class="mono" font-size="15">GATE 02</text>
+    <text x="258" y="152" class="ink" font-size="19" font-weight="700">Evidence</text>
+    <text x="258" y="180" class="ink" font-size="15">Provenance,</text>
+    <text x="258" y="200" class="ink" font-size="15">UNKNOWN states</text>
+
+    <rect x="436" y="88" width="158" height="128" class="surface"/>
+    <rect x="436" y="88" width="158" height="5" class="blue"/>
+    <text x="452" y="122" class="mono" font-size="15">GATE 03</text>
+    <text x="452" y="152" class="ink" font-size="19" font-weight="700">Authority</text>
+    <text x="452" y="180" class="ink" font-size="15">Intelligence ≠</text>
+    <text x="452" y="200" class="ink" font-size="15">execution rights</text>
+
+    <rect x="630" y="88" width="158" height="128" class="surface"/>
+    <rect x="630" y="88" width="158" height="5" class="teal"/>
+    <text x="646" y="122" class="mono" font-size="15">GATE 04</text>
+    <text x="646" y="152" class="ink" font-size="19" font-weight="700">Verification</text>
+    <text x="646" y="180" class="ink" font-size="15">Staged checks,</text>
+    <text x="646" y="200" class="ink" font-size="15">fail-closed</text>
+
+    <rect x="824" y="88" width="88" height="128" class="surface"/>
+    <rect x="824" y="88" width="88" height="5" class="blue"/>
+    <text x="836" y="122" class="mono" font-size="15">05</text>
+    <text x="836" y="152" class="ink" font-size="19" font-weight="700">Measure</text>
+    <text x="836" y="180" class="ink" font-size="14">Reconciled</text>
+    <text x="836" y="200" class="ink" font-size="14">outcome</text>
+  </g>
+  <path d="M206 152 H242 M400 152 H436 M594 152 H630 M788 152 H824" class="edge" marker-end="url(#arrow2)"/>
+
+  <line x1="48" y1="246" x2="912" y2="246" class="rule"/>
+  <text x="48" y="278" class="ink" font-size="19" font-weight="600">Abstention is a valid output. No edge, no bet; no clear gate, no action.</text>
+  <text x="48" y="308" class="mono" font-size="15">Marketplace monetization  ·  Agent context &amp; memory  ·  Model routing  ·  Financial execution</text>
+</svg>

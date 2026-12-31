@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-labelledby="title desc">
+  <title id="title">Majid Asghari Tabrizi — Product &amp; Technology Leader</title>
+  <desc id="desc">Editorial identity banner: Majid Asghari Tabrizi, Product and Technology Leader specializing in marketplace economics, AI systems, and platform architecture, with the thesis that complex business problems become measurable products and dependable systems.</desc>
+  <rect width="960" height="280" fill="#F7F5F0"/>
+  <rect x="0.5" y="0.5" width="959" height="279" fill="none" stroke="#D8DCE4"/>
+  <g stroke="#E3E2DC" stroke-width="1">
+    <path d="M48 48 H912 M48 232 H912 M48 48 V232 M912 48 V232"/>
+    <path d="M48 140 H912"/>
+  </g>
+  <rect x="48" y="48" width="6" height="184" fill="#1D4ED8"/>
+  <circle cx="888" cy="70" r="5" fill="#0E7490"/>
+  <text x="76" y="84" font-family="ui-monospace, SFMono-Regular, Cascadia Code, Consolas, monospace" font-size="19" letter-spacing="3" fill="#0E7490">PRODUCT &amp; TECHNOLOGY LEADER</text>
+  <text x="76" y="146" font-family="Inter, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#161B26">MAJID ASGHARI TABRIZI</text>
+  <text x="76" y="184" font-family="Inter, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="500" fill="#556070">Marketplace Economics  ·  AI Systems  ·  Platform Architecture</text>
+  <line x1="76" y1="204" x2="912" y2="204" stroke="#D8DCE4"/>
+  <text x="76" y="246" font-family="Inter, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="23" fill="#161B26">I turn complex business problems into measurable products and dependable systems.</text>
+  <text x="900" y="246" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Cascadia Code, Consolas, monospace" font-size="16" fill="#556070">QUANTIVIQ</text>
+</svg>
