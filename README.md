@@ -37,7 +37,11 @@ The common thread is a single thesis: **economics before features, evidence befo
 
 ## 03 — Selected Systems
 
-Six complementary, independent systems — not a monolithic product. Each card states purpose, distinction, and verified status.
+### CmdProof — CLI Validation for AI Agents
+
+[CmdProof](https://github.com/MajidAsghariTabrizi/cmdproof) checks flags, subcommands and version compatibility before an agent runs a command. It never executes the input. [Try the playground](https://majidasgharitabrizi.github.io/cmdproof/playground/) or inspect the live Glama ratings for tool definitions and maintenance.
+
+[![CmdProof on Glama — tool definitions and maintenance](https://glama.ai/mcp/servers/MajidAsghariTabrizi/cmdproof/badges/score.svg)](https://glama.ai/mcp/servers/MajidAsghariTabrizi/cmdproof)
 
 ### Free Best Router — Model Infrastructure
 - **Purpose:** Route LLM requests to the best available free model across providers with automatic failover.
